@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keranjang – AKBAR</title>
+  <meta name="description" content="Keranjang belanja AKBAR.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AKBAR">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Keranjang – AKBAR">
+  <meta property="og:description" content="Keranjang belanja AKBAR.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-compare-bar="off">
+  <noscript><p class="empty">Aktifkan JavaScript untuk menggunakan website AKBAR.</p></noscript>
+  <!-- Header, footer, dan isi halaman dirender oleh js/cart.js dari js/products.js dan keranjang di LocalStorage (js/cart-store.js) -->
+
+  <div class="topbar" id="topbar" hidden></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a href="index.html" class="brand" aria-label="AKBAR beranda">
+        <span class="brand__logo"></span>
+        <span class="brand__name">AKBAR</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="index.html#kategori">iPhone</a>
+        <a href="index.html#terbaru">Produk Terbaru</a>
+        <a href="index.html#katalog">Katalog</a>
+        <a href="index.html#promo">Promo</a>
+        <a href="index.html#layanan">Layanan</a>
+        <a href="index.html#kontak">Kontak</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="icon-btn" href="index.html#katalog" aria-label="Cari produk" title="Cari produk"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+        <a class="icon-btn" id="compareLink" href="compare.html" aria-label="Bandingkan produk" title="Bandingkan produk"><svg viewBox="0 0 24 24"><path d="M8 3L4 7l4 4M4 7h12M16 21l4-4-4-4M20 17H8"/></svg><span class="badge" data-compare-count hidden>0</span></a>
+        <a class="icon-btn is-current" id="cartBtn" data-cart-link href="cart.html" aria-label="Keranjang" title="Keranjang" aria-current="page"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><span class="badge" data-cart-count hidden>0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="cart">
+    <div class="container" id="cartRoot"></div>
+  </main>
+
+  <footer class="footer" id="kontak">
+    <div class="container footer__grid">
+      <div>
+        <div class="brand brand--footer"><span class="brand__logo"></span><span class="brand__name">AKBAR</span></div>
+        <p class="footer__about" id="footerAbout"></p>
+      </div>
+      <div><h3>Belanja</h3><a href="index.html#kategori">Seri iPhone</a><a href="index.html#terbaru">Produk Terbaru</a><a href="index.html#katalog">Katalog</a><a href="compare.html">Bandingkan</a><a href="cart.html">Keranjang</a><a href="index.html#promo">Promo</a></div>
+      <div><h3>Layanan</h3><div id="footerServices"></div></div>
+      <div><h3>Kontak</h3><div id="footerContact"></div></div>
+    </div>
+    <div class="container footer__bottom">© <span id="year"></span> AKBAR. Semua hak dilindungi. iPhone adalah merek dagang Apple Inc.</div>
+  </footer>
+
+  <script src="js/products.js?v=9"></script>
+  <script src="js/compare-store.js?v=9"></script>
+  <script src="js/cart-store.js?v=9"></script>
+  <script src="js/cart.js?v=9"></script>
+</body>
+</html>
